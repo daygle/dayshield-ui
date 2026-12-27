@@ -13,6 +13,11 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    ignore:
+      # Only ESLint uses this copy; typescript-eslint does not support 7 yet.
+      # The build uses TypeScript 7, installed as "typescript-7".
+      - dependency-name: "typescript"
+        versions: [">=6.1"]
 
   - package-ecosystem: "github-actions"
     directory: "/"

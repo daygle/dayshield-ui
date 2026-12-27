@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "tsc && vite build",
+    "typecheck": "node node_modules/typescript-7/bin/tsc",
+    "build": "npm run typecheck && vite build",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
@@ -31,6 +32,7 @@
     "prettier": "^3.10.3",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3",
+    "typescript-7": "npm:typescript@^7.1.2",
     "vite": "^8.4.5"
   }
 }
