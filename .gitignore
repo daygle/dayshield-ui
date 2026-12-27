@@ -21,3 +21,19 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build and test output
+coverage/
+*.tsbuildinfo
+
+# Editor, system and log files
+Thumbs.db
